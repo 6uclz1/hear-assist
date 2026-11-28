@@ -98,7 +98,7 @@ jobs:
           REAZONSPEECH_ARCHIVE_SHA256: e0981d0d5d7b446d41010831b59091ebf57d2aa7b79980f67ca37af460b5842d
 
       - name: Setup uv
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           version: "0.13.4"
           enable-cache: false
