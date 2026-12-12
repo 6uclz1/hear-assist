@@ -27,7 +27,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup Node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           # 依存のキャッシュ汚染を避けるため、キャッシュは使わない。
@@ -98,7 +98,7 @@ jobs:
           REAZONSPEECH_ARCHIVE_SHA256: e0981d0d5d7b446d41010831b59091ebf57d2aa7b79980f67ca37af460b5842d
 
       - name: Setup uv
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           version: "0.13.4"
           enable-cache: false
