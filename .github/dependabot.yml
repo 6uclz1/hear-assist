@@ -10,6 +10,16 @@ updates:
     groups:
       npm-minor-and-patch:
         update-types: [minor, patch]
+    # 上流の peer 制約で入れられないメジャー更新は、対応されるまで提案させない。
+    ignore:
+      # eslint-plugin-jsx-a11y (6.10.2) の peer が eslint ^9 まで。@eslint/js 10 は eslint ^10 が必要。
+      - dependency-name: eslint
+        update-types: [version-update:semver-major]
+      - dependency-name: "@eslint/js"
+        update-types: [version-update:semver-major]
+      # typescript-eslint の peer が typescript <6.1.0。
+      - dependency-name: typescript
+        update-types: [version-update:semver-major]
     open-pull-requests-limit: 5
 
   - package-ecosystem: github-actions
